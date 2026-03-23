@@ -2,8 +2,22 @@
 
 ## Build project
 
+### create build/
+
 ```bash
-cmake --build build
+cmake -S . -B build
+```
+
+### compile project
+
+```bash
+cmake --build build -j$(nproc)
+```
+
+## Run tests
+
+```bash
+./build/unit_tests
 ```
 
 ## Run project
